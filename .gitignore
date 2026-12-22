@@ -1,2 +1,16 @@
+# Compiled binaries and build artifacts
 *.exe
+*.out
+*.o
+*.obj
+*.a
+*.so
+*.dll
+
+# VS Code & Code Runner temp files
+.vscode/
 tempCodeRunnerFile.*
+
+# Windows system files
+Thumbs.db
+Desktop.ini
